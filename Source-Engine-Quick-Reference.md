@@ -1,4 +1,4 @@
-Source is a difficult engine to use (especially for people who don't know how to use C++). This page is designed to be a catalogue of helpful links for developers.
+Source is a difficult engine to use especially for people who don't know how to use C++ (like us developers). This page is designed to be a catalogue of helpful links for developers.
 
 # Compiling the Code
 There are numerous errors that appear when compiling, many of which originate from the `QC_Eyes` project. This section is dedicated to trying to help resolve such issues. These instructions are specifically targeted towards compiling with Visual Studio 2013, but may be applied to other versions of VS.
