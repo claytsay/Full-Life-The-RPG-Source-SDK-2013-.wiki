@@ -1,7 +1,7 @@
 A page dedicated to documenting project forks.
 
 ## `master`
-The main project. The branch here is reserved for versions of the game that work (i.e. compile).
+The main project. This branch is reserved for versions of the game that work (i.e. compile).
 
 
 ## `Experimental`
