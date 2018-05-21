@@ -1,1 +1,0 @@
-All schematics and concept art which I make will be available here.
