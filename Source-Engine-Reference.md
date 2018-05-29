@@ -9,9 +9,9 @@ The process is quite weird and may not work, but so far this is what we've got:
 2. Execute `creategameprojects.bat`
 3. Execute `createallprojects.bat`
 4. Open `everything.sln` with Visual Studio
-  * Confirm that newly-added files are included in the project (e.g. `weapon_pistol2.cpp`)
+    * Confirm that newly-added files are included in the project (e.g. `weapon_pistol2.cpp`)
 5. Rebuild the solution
-6. Follow the following section to resolve other issues
+6. Follow the [following section](https://github.com/claytsay/Full-Life-The-RPG-Source-SDK-2013-/wiki/Source-Engine-Reference#specific-errors) to resolve other issues
 
 ## Specific Errors
 ### Error C1189
