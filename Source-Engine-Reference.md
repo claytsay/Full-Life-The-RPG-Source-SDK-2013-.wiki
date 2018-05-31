@@ -6,8 +6,8 @@ There are numerous errors that appear when compiling, many of which originate fr
 ## General Guide
 The process is quite weird and may not work, but so far this is what we've got:
 1. Download the repository from GitHub
-2. Execute `creategameprojects.bat`
-3. Execute `createallprojects.bat`
+2. Execute `createallprojects.bat`
+3. Execute `creategameprojects.bat`
 4. Open `everything.sln` with Visual Studio
     * Confirm that newly-added files are included in the project (e.g. `weapon_pistol2.cpp`)
 5. Rebuild the solution
