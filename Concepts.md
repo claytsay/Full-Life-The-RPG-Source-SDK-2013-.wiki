@@ -27,6 +27,6 @@ Who doesn't like rocket-jumping? This spell will give the player a magical boost
 ## Maps
 All schematics and concept art which I make will be available here.
 
-![Hub Map](https://drive.google.com/file/d/1s4aYuX7K6Zfft7dUxYAZhytgDRNqKYOI/view?usp=sharing)
-![Weapon Schematics](https://drive.google.com/file/d/18SLlzU0IocrbiujyO9umGHQxVnuIWvUy/view?usp=sharing)
-![U.I Notes](https://drive.google.com/file/d/1s4aYuX7K6Zfft7dUxYAZhytgDRNqKYOI/view?usp=sharing)
+https://drive.google.com/file/d/1s4aYuX7K6Zfft7dUxYAZhytgDRNqKYOI/view?usp=sharing
+https://drive.google.com/file/d/18SLlzU0IocrbiujyO9umGHQxVnuIWvUy/view?usp=sharing
+https://drive.google.com/file/d/1s4aYuX7K6Zfft7dUxYAZhytgDRNqKYOI/view?usp=sharing
