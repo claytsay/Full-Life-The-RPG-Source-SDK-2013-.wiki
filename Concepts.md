@@ -16,7 +16,7 @@ This simple, easy-to-understand spell is a magic ball which will detonate on imp
 This similarly simple spell is a magic pulse which will heal the user and provide minor damage resistance.
 
 ### Stun Magic
-This spell will freeze NPCs cold in their tracks for a set time period when targeted by it, turning them into sitting ducks. Deals small damage over time.
+This spell will freeze NPCs cold in their tracks for a set time period, turning them into sitting ducks. Deals small damage over time.
 
 ### Energy Shield
 Press a key to project a shield in front of you using magical energy. This shield wall will absorb all damage that originates from the front of the player, but restricts him to the melee weapon while it is up. The shield will heal the player slowly over time.
