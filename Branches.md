@@ -1,4 +1,4 @@
-A page dedicated to documenting project forks.
+A page dedicated to documenting project branches.
 
 ## `master`
 The main project. This branch is reserved for versions of the game that work (i.e. compile).
