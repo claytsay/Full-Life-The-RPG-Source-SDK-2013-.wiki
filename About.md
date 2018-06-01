@@ -7,8 +7,8 @@ I actually don't major in computer science: I'm a chemical engineering major. Th
 So far, I've been responsible for mostly back-end development: weapon mechanics, compiling the game, &c.
 
 ### Lord Scrubington II
-<insert bio here>
+Somewhat of a quasi "front-end" developer. Helps with maps, viewmodels, that sort of thing.
 
 ### TRAPHORSE
-<insert bio here>
+The group member who is somewhat distant from the rest of us. Currently is in the process of developing the game's maps.
 
