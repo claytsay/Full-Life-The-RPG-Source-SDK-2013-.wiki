@@ -1,11 +1,12 @@
 ## How to Play
-1. Download and install Steam
-2. Download and install Source SDK Base Singleplayer 2013 via Steam
-3. Set Source SDK Base Singleplayer 2013 to opt into the "upcoming -" beta branch
-3. Copy-paste or symlink the "\mod_hl2" folder to "C:\Program Files (x86)\Steam\steamapps\sourcemods"
-4. Rename the new folder "FullLife-TheRPG-SDK2013"
-5. Restart Steam (the game should appear in the Steam library) and run the game
-6. From the advanced settings, enable the developer console--this is necessary to load the maps
+1. Clone/download the `master` branch of the repository
+2. Download and install Steam
+3. Download and install Source SDK Base Singleplayer 2013 via Steam
+4. Set Source SDK Base Singleplayer 2013 to opt into the `upcoming -` beta branch
+5. Copy-paste or symlink the `\mod_hl2` folder to `C:\Program Files (x86)\Steam\steamapps\sourcemods`
+6. Rename the new folder `FullLife-TheRPG-SDK2013`
+7. Restart Steam (the game should appear in the Steam library) and run the game
+8. From the advanced settings, enable the developer console--this is necessary to load the maps
 
 ## Using the Developer Console
 ### Map Loading
